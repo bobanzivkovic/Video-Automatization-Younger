@@ -1,0 +1,39 @@
+# Environment — NEVER commit real keys
+.env
+
+# Generated output
+output/
+logs/
+
+# Memory (personal context — keep private)
+memory/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Music cache
+music_cache/
+*.mp3
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Vendored dependencies (install via pip instead)
+src/vendor/
+
+# Node
+node_modules/
+remotion-test/node_modules/
+
+# IDE
+.vscode/
+.idea/
